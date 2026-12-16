@@ -1,17 +1,4 @@
-/* ================================================================
-   ENTORYX — ads configuration + site controls (one file per package)
-
-   *** ADS GO-LIVE — the ONLY file to edit ***
-   1. Set ADSENSE_PUBLISHER_ID to the owner's AdSense publisher ID
-      (e.g. "pub-1234567890123456").
-   2. Set the three AD_SLOTS values to the ad-unit IDs created in
-      the AdSense dashboard for the placements below.
-   3. Put the matching ads.txt line at the main package root.
-   While ADSENSE_PUBLISHER_ID is empty, no ad code loads at all:
-   every slot renders as the labelled placeholder styled in the
-   page, exactly as approved. When an ID is present, this loader
-   injects the AdSense library once and fills each slot in place.
-   ================================================================ */
+/* ENTORYX ads + site controls. ADS GO-LIVE: set ADSENSE_PUBLISHER_ID + AD_SLOTS here; empty slots stay hidden, no ad code loads without an ID. */
 var ADSENSE_PUBLISHER_ID = "pub-4955491745019521";   // owner's AdSense ID (set 2026-12-10)
 var AD_SLOTS = {
   "leaderboard": "",                      // below-header / hub banner
@@ -444,3 +431,5 @@ function render(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",render);else render();
 }catch(e){}})();
+
+/*s121 central UI*/(function(){if(window.__e121l)return;window.__e121l=1;var s=document.createElement("script");s.src="https://entoryx.bond/assets/entoryx121.js";s.defer=true;document.head.appendChild(s)})();
